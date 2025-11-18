@@ -1,5 +1,9 @@
-# Video Upload App
+# Video Upload Media Directory
 
-This is a sample MP4 placeholder. In a real application, you would upload actual MP4 video files.
+This directory stores uploaded MP4 video files.
 
-When you upload MP4 files, they will appear in the /wwwroot/media folder and be served as static content.
+## Notes
+- Only MP4 files are accepted
+- Maximum file size: 200MB per file
+- Files are served as static content by the web server
+- Files with the same name will be overwritten on upload
