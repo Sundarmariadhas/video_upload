@@ -1,0 +1,59 @@
+@{
+    ViewData["Title"] = "Upload Videos";
+}
+
+<div class="upload-container">
+    <div class="upload-header">
+        <h1>Upload Videos</h1>
+        <a href="@Url.Action("Index")" class="btn btn-secondary">Back to Catalog</a>
+    </div>
+    
+    @if(TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success">
+            @TempData["SuccessMessage"]
+        </div>
+    }
+    
+    @if(TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-error">
+            @TempData["ErrorMessage"]
+        </div>
+    }
+    
+    <div class="upload-card">
+        <form asp-action="Upload" method="post" enctype="multipart/form-data" class="upload-form">
+            <div class="upload-area" id="uploadArea">
+                <div class="upload-icon">📁</div>
+                <h3>Drop MP4 files here or click to browse</h3>
+                <p>Maximum file size: 200MB per file</p>
+                <input type="file" id="fileInput" name="files" multiple accept=".mp4" required>
+                <button type="button" class="btn btn-outline" id="browseButton">Browse Files</button>
+            </div>
+            
+            <div class="file-list" id="fileList" style="display: none;">
+                <h4>Selected Files:</h4>
+                <ul id="selectedFiles"></ul>
+            </div>
+            
+            <div class="upload-actions">
+                <button type="submit" class="btn btn-primary" id="uploadButton" disabled>
+                    <span class="upload-text">Upload Videos</span>
+                    <span class="upload-spinner" style="display: none;">Uploading...</span>
+                </button>
+                <button type="button" class="btn btn-secondary" id="clearButton" disabled>Clear Selection</button>
+            </div>
+        </form>
+    </div>
+    
+    <div class="upload-info">
+        <h3>Upload Requirements</h3>
+        <ul>
+            <li>Only MP4 files are supported</li>
+            <li>Maximum file size: 200MB per file</li>
+            <li>Multiple files can be uploaded at once</li>
+            <li>Files with the same name will be overwritten</li>
+        </ul>
+    </div>
+</div>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Video Upload App</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <a class="navbar-brand" href="/">🎬 cb-coding-challenge</a>
+                <ul class="nav-links">
+                    <li><a href="@Url.Action("Index", "Home")" class="nav-link">Catalog</a></li>
+                    <li><a href="@Url.Action("Upload", "Home")" class="nav-link">Upload</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    
+    <main class="main-content">
+        <div class="container">
+            @RenderBody()
+        </div>
+    </main>
+    
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 - Video Upload App</p>
+        </div>
+    </footer>
+    
+    <script src="~/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\sujit\\OneDrive\\Desktop\\SUNDAR\\PROJECTS\\Video_upload\\VideoUploadApp\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\sujit\\OneDrive\\Desktop\\SUNDAR\\PROJECTS\\Video_upload\\VideoUploadApp\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\sujit\\OneDrive\\Desktop\\SUNDAR\\PROJECTS\\Video_upload\\VideoUploadApp\\wwwroot\\media\\Art Tag New Text.mp4",
+      "PackagePath": "staticwebassets\\media\\Art Tag New Text.mp4"
+    },
+    {
+      "Id": "C:\\Users\\sujit\\OneDrive\\Desktop\\SUNDAR\\PROJECTS\\Video_upload\\VideoUploadApp\\wwwroot\\media\\README.md",
+      "PackagePath": "staticwebassets\\media\\README.md"
+    },
+    {
+      "Id": "C:\\Users\\sujit\\OneDrive\\Desktop\\SUNDAR\\PROJECTS\\Video_upload\\VideoUploadApp\\wwwroot\\media\\Remove Text.mp4",
+      "PackagePath": "staticwebassets\\media\\Remove Text.mp4"
+    },
+    {
+      "Id": "C:\\Users\\sujit\\OneDrive\\Desktop\\SUNDAR\\PROJECTS\\Video_upload\\VideoUploadApp\\wwwroot\\media\\cb-coding-challenge-example-demo.mp4",
+      "PackagePath": "staticwebassets\\media\\cb-coding-challenge-example-demo.mp4"
+    },
+    {
+      "Id": "C:\\Users\\sujit\\OneDrive\\Desktop\\SUNDAR\\PROJECTS\\Video_upload\\VideoUploadApp\\wwwroot\\media\\sap_1.mp4",
+      "PackagePath": "staticwebassets\\media\\sap_1.mp4"
+    },
+    {
+      "Id": "C:\\Users\\sujit\\OneDrive\\Desktop\\SUNDAR\\PROJECTS\\Video_upload\\VideoUploadApp\\wwwroot\\media\\sap_2.mp4",
+      "PackagePath": "staticwebassets\\media\\sap_2.mp4"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.VideoUploadApp.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.VideoUploadApp.props",
+      "PackagePath": "build\\VideoUploadApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.VideoUploadApp.props",
+      "PackagePath": "buildMultiTargeting\\VideoUploadApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.VideoUploadApp.props",
+      "PackagePath": "buildTransitive\\VideoUploadApp.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

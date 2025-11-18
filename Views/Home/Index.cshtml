@@ -1,0 +1,66 @@
+@model List<VideoUploadApp.Models.VideoModel>
+@{
+    ViewData["Title"] = "Video Catalog";
+}
+
+<div class="catalog-container">
+    <div class="catalog-header">
+        <h1>Video Catalog</h1>
+        <a href="@Url.Action("Upload")" class="btn btn-primary">Upload Videos</a>
+    </div>
+    
+    @if(TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success">
+            @TempData["SuccessMessage"]
+        </div>
+    }
+    
+    @if(TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-error">
+            @TempData["ErrorMessage"]
+        </div>
+    }
+    
+    <div class="video-player-container" id="videoPlayerContainer" style="display: none;">
+        <div class="video-player-header">
+            <h3 id="currentVideoTitle">Now Playing</h3>
+            <button class="btn-close" id="closeVideoPlayer">&times;</button>
+        </div>
+        <video id="videoPlayer" controls>
+            Your browser does not support the video tag.
+        </video>
+    </div>
+    
+    @if(Model.Any())
+    {
+        <div class="video-grid">
+            @foreach(var video in Model)
+            {
+                <div class="video-card" data-video-path="@video.FilePath" data-video-name="@video.DisplayName">
+                    <div class="video-thumbnail">
+                        <div class="play-button">▶</div>
+                        <div class="video-duration">MP4</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">@video.DisplayName</h3>
+                        <div class="video-meta">
+                            <span class="file-size">@(Math.Round(video.FileSize / 1024.0 / 1024.0, 2)) MB</span>
+                            <span class="upload-date">@video.UploadDate.ToString("MMM dd, yyyy")</span>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+    else
+    {
+        <div class="empty-state">
+            <div class="empty-icon">📁</div>
+            <h3>No videos uploaded yet</h3>
+            <p>Upload your first MP4 video to get started.</p>
+            <a href="@Url.Action("Upload")" class="btn btn-primary">Upload Videos</a>
+        </div>
+    }
+</div>

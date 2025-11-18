@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TypeScriptCompileBlocked>true</TypeScriptCompileBlocked>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <TypeScriptCompile Include="TypeScript\**\*.ts" />
+  </ItemGroup>
+
+  <Target Name="CompileTypeScript" BeforeTargets="Build" Condition="'$(Configuration)' == 'Release'">
+    <Exec Command="tsc --project TypeScript" ContinueOnError="false" />
+  </Target>
+
+</Project>
